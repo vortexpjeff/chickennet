@@ -1,0 +1,42 @@
+{
+  "bundle_files": {
+    "model_json_sha256": "55f90ded3c634191614b7a1db418b7062529765a985397572d83213490e3a809",
+    "nested_inventory_sha256": "7f54b3e2fe4c790206a8ab903958554b6f6e0397dc9f8f0c977e4f9e95daba59",
+    "weights_npz_sha256": "fc000e6a253cee2163379bbc6ec533522402cc88755ec35c8188eb62db8e0a61"
+  },
+  "created_at": "2026-08-08T22:48:23.173354-04:00",
+  "custody": {
+    "coordinates_included": false,
+    "exact_deployed_bundle_public": true,
+    "exact_training_manifest_public": false,
+    "perch_weights_included": false,
+    "private_paths_included": false,
+    "source_joblib_public": false,
+    "training_audio_included": false,
+    "uploader_identities_included": false
+  },
+  "hub_repository": "TheVortexProject/chickennet-research-0.2.0-perch2",
+  "model": {
+    "bundle_id": "d81cd5aee82176065f79abe4ae19db69f5c52c0ca4818d43fd981bf7781dcc41",
+    "class_name": "chicken_vocalization_present",
+    "feature_dimension": 1536,
+    "field_review_threshold": 0.9999,
+    "logical_dataset_hash": "eae3953337fa2014596d5e95f0c63387421366196fed38888a5723da01f33935",
+    "perch_model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff",
+    "research_threshold": 0.47,
+    "runtime_slug": "chickennet-dev2-field-probe",
+    "source_artifact_sha256": "d1595cc65a484ea963172dcc3c8d4b20e0fb6fbc0771883b40105b77668d6686",
+    "training_manifest_jsonl_sha256": "afe315fcb4f6f8a096ea45a0cc20c6b86256b868b7f5e5589257aec8a228d1d5"
+  },
+  "release_id": "chickennet-research-0.2.0-perch2",
+  "release_kind": "public_noncommercial_exact_deployed_review_bundle",
+  "rights": {
+    "core_releasable_windows": 3492,
+    "license": "CC BY-NC-SA 4.0",
+    "private_training_windows": 0,
+    "research_noncommercial_windows": 2000
+  },
+  "schema_version": 1,
+  "source_repository": "https://github.com/vortexpjeff/chickennet",
+  "source_tag": "chickennet-research-0.2.0-perch2"
+}

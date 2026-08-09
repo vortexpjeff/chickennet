@@ -1,0 +1,57 @@
+{
+  "bundle_id": "d81cd5aee82176065f79abe4ae19db69f5c52c0ca4818d43fd981bf7781dcc41",
+  "bundle_model_sha256": "55f90ded3c634191614b7a1db418b7062529765a985397572d83213490e3a809",
+  "bundle_weights_sha256": "fc000e6a253cee2163379bbc6ec533522402cc88755ec35c8188eb62db8e0a61",
+  "class_name": "chicken_vocalization_present",
+  "deployed_threshold": 0.9999,
+  "lanes": {
+    "chicken_weak_positive": {
+      "activation_rate": 0.21428571428571427,
+      "activations": 9,
+      "samples": 42,
+      "score_quantiles": {
+        "0": 1.835065002959586e-07,
+        "0.5": 0.9795189294949866,
+        "0.9": 0.9999969452326264,
+        "0.95": 0.9999976317612368,
+        "0.99": 0.9999993128285192,
+        "1": 0.9999999711739697
+      }
+    },
+    "dog_negative": {
+      "activation_rate": 0.038461538461538464,
+      "activations": 1,
+      "samples": 26,
+      "score_quantiles": {
+        "0": 2.2558820780389994e-06,
+        "0.5": 0.017618851882763863,
+        "0.9": 0.9879868424511276,
+        "0.95": 0.9995457625330131,
+        "0.99": 0.9999593853405481,
+        "1": 0.9999975274014152
+      }
+    },
+    "frog_activation": {
+      "activation_rate": 0.0007645259938837921,
+      "activations": 1,
+      "samples": 1308,
+      "score_quantiles": {
+        "0": 1.209849788572444e-09,
+        "0.5": 0.0007015952109483135,
+        "0.9": 0.008955526353078358,
+        "0.95": 0.037953287782355086,
+        "0.99": 0.9265469018042567,
+        "1": 0.9999303647941313
+      }
+    }
+  },
+  "method": "Retained challenge embeddings replayed through the exact deployed broad-head bundle. Operational thresholds were chosen after these challenge sets were examined, so results are descriptive rather than independent threshold selection or field accuracy estimates.",
+  "schema_version": 1,
+  "source_artifact_sha256": "d1595cc65a484ea963172dcc3c8d4b20e0fb6fbc0771883b40105b77668d6686",
+  "source_to_bundle_array_parity": {
+    "coef_max_abs": 0.0,
+    "intercept_max_abs": 0.0,
+    "scaler_mean_max_abs": 0.0,
+    "scaler_scale_max_abs": 0.0
+  }
+}

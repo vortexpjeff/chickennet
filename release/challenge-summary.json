@@ -1,0 +1,25 @@
+{
+  "lanes": {
+    "chicken_weak_positive": {
+      "activations": 31,
+      "interpretation": "Locked public weak-positive recall challenge; no threshold tuning.",
+      "samples": 42,
+      "windows_sha256": "7011c1f5e73f6c7771eff9ee62b04359f2cb61714c92c51e3cdc37364718d075"
+    },
+    "dog_negative": {
+      "activations": 9,
+      "interpretation": "Untouched public dog negative challenge for ChickenNet; no threshold tuning.",
+      "samples": 26,
+      "windows_sha256": "a99b6cd822dac4102f7d27af400c001e768dfc75e05866c4cffe3c3249793250"
+    },
+    "frog_activation": {
+      "activations": 23,
+      "interpretation": "Generic private deployment-domain activation diagnostic; not a public benchmark, a reviewed chicken-absence set, or threshold-selection evidence.",
+      "samples": 1308,
+      "windows_sha256": "d1b4e4fa00c66668802909c04152b87d370e7632b823356f19068b6df428e3a7"
+    }
+  },
+  "research_threshold": 0.47,
+  "schema_version": 1,
+  "source_artifact_sha256": "d1595cc65a484ea963172dcc3c8d4b20e0fb6fbc0771883b40105b77668d6686"
+}

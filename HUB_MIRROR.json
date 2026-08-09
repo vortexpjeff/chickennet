@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "hub_repository": "TheVortexProject/chickennet-research-0.2.0-perch2",
+  "hub_commit": "791e2c953f16317b462cb771ce04c32e32b4bd9a",
+  "verified_bundle_id": "d81cd5aee82176065f79abe4ae19db69f5c52c0ca4818d43fd981bf7781dcc41",
+  "hub_readme_sha256": "d11121297fadea9f8accedef06e13c837a18099aed318a8c0bb3f4ba69347b8a",
+  "verification": "unauthenticated public full-byte round trip"
+}
