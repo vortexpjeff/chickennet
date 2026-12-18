@@ -125,7 +125,7 @@ Do not feed waveforms directly into this artifact.
 
 ## Sources
 
-- Ross-308: Díaz de Cerio et al., DOI `10.34810/DATA3437`
+- Ross-308: Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record; DOI `10.34810/DATA3437`
 - ESC-50: Piczak, DOI `10.1145/2733373.2806390`
 - Perch: Ghani et al., *Global birdsong embeddings enable superior transfer learning for bioacoustic classification*, Scientific Reports (2023)
 

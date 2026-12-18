@@ -1,0 +1,46 @@
+{
+  "schema": "vortex_continuous_activation_model_excerpt_v1",
+  "generated_at_utc": "2026-12-16T04:48:44.870214+00:00",
+  "source_report": "TheVortexProject/bioacoustics-public-benchmark/continuous-activation-report.json",
+  "definitions": {
+    "field_activation_load": "threshold-crossing windows/hour over all field-ledger scored audio; unlabelled, not false-positive rate",
+    "random_control_sample": "saved 1-in-240 deterministic field-listener controls; unlabelled random-audio activation sample",
+    "reviewed_negative_candidates": "archive decision-form items with this head marked absent (certainty confirmed) and this head's evidence attached; non-target/pre-filled absences may not be independently adjudicated; reviewed-candidate convenience sample, not continuous FPR"
+  },
+  "data": {
+    "chickennet-dev2-field-probe": {
+      "head": "chicken",
+      "bundle_id": "d81cd5aee82176065f79abe4ae19db69f5c52c0ca4818d43fd981bf7781dcc41",
+      "field": {
+        "threshold": 0.9999,
+        "processed_windows": 944442,
+        "distinct_recordings": 314814,
+        "observed_hours": 1311.725,
+        "threshold_crossing_windows": 3163,
+        "threshold_crossing_windows_per_hour": 2.411,
+        "merged_events": 2525,
+        "merged_events_per_hour": 1.925,
+        "capture_start_utc": "2026-07-16T00:11:31.997921+00:00",
+        "capture_end_utc": "2026-10-22T14:48:49.030992+00:00",
+        "label_status": "all field-processed windows; unlabelled operational activation load"
+      },
+      "random_controls": {
+        "threshold": 0.9999,
+        "control_recordings": 1255,
+        "control_windows": 3765,
+        "control_hours": 5.2292,
+        "threshold_crossing_windows": 0,
+        "threshold_crossing_windows_per_hour": 0.0,
+        "max_observed_score": 0.999899,
+        "note": "1-in-240 deterministic listener controls; unlabelled random-audio activation sample"
+      },
+      "reviewed_negative_candidates": {
+        "reviewed_negative_items_with_head_evidence": 1914,
+        "reviewed_negative_hours": 2.6583,
+        "threshold_crossing_items": 128,
+        "threshold_crossing_items_per_hour": 48.15,
+        "note": "archive decision-form items with this head marked absent (certainty confirmed) and this head's evidence attached; non-target/pre-filled absences may not be independently adjudicated; reviewed-candidate convenience sample, NOT random continuous FPR"
+      }
+    }
+  }
+}
