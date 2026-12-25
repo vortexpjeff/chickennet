@@ -1,42 +1,67 @@
 {
-  "bundle_files": {
-    "model_json_sha256": "55f90ded3c634191614b7a1db418b7062529765a985397572d83213490e3a809",
-    "nested_inventory_sha256": "7f54b3e2fe4c790206a8ab903958554b6f6e0397dc9f8f0c977e4f9e95daba59",
-    "weights_npz_sha256": "fc000e6a253cee2163379bbc6ec533522402cc88755ec35c8188eb62db8e0a61"
-  },
-  "created_at": "2026-08-08T22:48:23.173354-04:00",
+  "schema_version": 1,
+  "release_id": "chickennet-research-0.3.0-perch2",
+  "release_kind": "public_noncommercial_research_candidate_not_deployed",
+  "source_repository": "https://github.com/vortexpjeff/chickennet",
+  "hub_repository": "TheVortexProject/chickennet-research-0.3.0-perch2",
+  "created_at": "2026-12-25T19:24:12Z",
   "custody": {
     "coordinates_included": false,
-    "exact_deployed_bundle_public": true,
-    "exact_training_manifest_public": false,
-    "perch_weights_included": false,
     "private_paths_included": false,
+    "source_audio_included": false,
     "source_joblib_public": false,
     "training_audio_included": false,
-    "uploader_identities_included": false
+    "uploader_identities_included": false,
+    "exact_training_manifest_public": false,
+    "note": "Exact public JSON/NPZ bundle, sanitized summaries, and dataset-level citations are published; private audio, manifests, and joblib remain private."
   },
-  "hub_repository": "TheVortexProject/chickennet-research-0.2.0-perch2",
   "model": {
-    "bundle_id": "d81cd5aee82176065f79abe4ae19db69f5c52c0ca4818d43fd981bf7781dcc41",
+    "bundle_id": "4532c9a2e6ce4677322abb97f2bd86028ee8c6f81798f0707086a0d101dc5f9c",
     "class_name": "chicken_vocalization_present",
     "feature_dimension": 1536,
-    "field_review_threshold": 0.9999,
-    "logical_dataset_hash": "eae3953337fa2014596d5e95f0c63387421366196fed38888a5723da01f33935",
     "perch_model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff",
-    "research_threshold": 0.47,
+    "runtime_slug": "chickennet-dev3-field-probe",
+    "selected_threshold": 0.6,
+    "threshold_status": "selected spring operating point; provisional; not calibrated on prospective field block",
+    "deployment_status": "not deployed",
+    "live_listener_relationship": "unchanged; new bundle not installed",
+    "source_artifact_sha256": "e1e28dce990340d0cdb2648e95fb48e04962a33c0703617965c3beda4e1ba1da",
+    "training_manifest_jsonl_sha256": "2c6cc5cdd62d0c0ef05a26ba705ce2b00d341d259dadc5166dadd8c7f0f1ece1",
+    "bundle_model_json_sha256": "5e14b74ff5fc2e57790fb8e4411c14f6edf4cdbea3447608cddf0e0d8fbfa513",
+    "bundle_weights_sha256": "4178fc0f0eee55a9444005eec57b46d4ec035bd5916355d337186f0a2c55911f"
+  },
+  "previous_release": {
+    "release_id": "chickennet-research-0.2.0-perch2",
     "runtime_slug": "chickennet-dev2-field-probe",
-    "source_artifact_sha256": "d1595cc65a484ea963172dcc3c8d4b20e0fb6fbc0771883b40105b77668d6686",
-    "training_manifest_jsonl_sha256": "afe315fcb4f6f8a096ea45a0cc20c6b86256b868b7f5e5589257aec8a228d1d5"
+    "bundle_id": "d81cd5aee82176065f79abe4ae19db69f5c52c0ca4818d43fd981bf7781dcc41",
+    "threshold": 0.9999,
+    "status": "historical"
   },
-  "release_id": "chickennet-research-0.2.0-perch2",
-  "release_kind": "public_noncommercial_exact_deployed_review_bundle",
   "rights": {
-    "core_releasable_windows": 3492,
     "license": "CC BY-NC-SA 4.0",
-    "private_training_windows": 0,
-    "research_noncommercial_windows": 2000
+    "training_audio_redistributed": false,
+    "perch_weights_included": false,
+    "rights_lane_counts": {
+      "research_noncommercial": 1434,
+      "core_releasable": 2328,
+      "private_local_research": 4435,
+      "public_cc_by_auxiliary": 199
+    }
   },
-  "schema_version": 1,
-  "source_repository": "https://github.com/vortexpjeff/chickennet",
-  "source_tag": "chickennet-research-0.2.0-perch2"
+  "benchmark_summary": {
+    "local_oof_ap": 0.9697426726194455,
+    "local_oof_auc": 0.98806460953532,
+    "local_at_0.60": {
+      "tp": 1059,
+      "fn": 186,
+      "fp": 52,
+      "tn": 3138,
+      "precision": 0.9531953195319532,
+      "recall": 0.8506024096385543,
+      "fpr": 0.016300940438871474,
+      "f1": 0.8989813242784381,
+      "threshold": 0.6
+    },
+    "open_smartears_test_recall_at_0.60": 0.6954732510288066
+  }
 }

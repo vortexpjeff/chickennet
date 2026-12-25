@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "hub_repository": "TheVortexProject/chickennet-research-0.2.0-perch2",
-  "hub_commit": "e310bcf4c85dbba6cb2bd75af0c29134ee5b1c2c",
-  "verified_bundle_id": "d81cd5aee82176065f79abe4ae19db69f5c52c0ca4818d43fd981bf7781dcc41",
-  "hub_readme_sha256": "52e645e0539f1501a0f7a246b18d99e52da37a50e776df51e9bc1c003a1621a6",
-  "verification": "full-byte mirror sync verified against Hugging Face after adding standardized dataset citation ledger"
+  "hub_repository": "TheVortexProject/chickennet-research-0.3.0-perch2",
+  "hub_commit": "0645cc04a9ca2f3a6761dd9a82e0eb58e149ef4a",
+  "verified_bundle_id": "4532c9a2e6ce4677322abb97f2bd86028ee8c6f81798f0707086a0d101dc5f9c",
+  "hub_readme_sha256": "84ebbc2e3a565723d5081eb22ad3e956d8e8208e6a489249c3549feeccc80b66",
+  "verification": "full-byte mirror sync verified against Hugging Face after ChickenNet 0.3.0 Candidate E publication (threshold 0.60; not deployed)"
 }

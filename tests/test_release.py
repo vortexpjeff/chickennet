@@ -44,9 +44,9 @@ def test_root_inventory_is_complete() -> None:
 
 def test_active_bundle_identity_and_feature_contract() -> None:
     bundle = load_bundle(ROOT / 'bundle')
-    assert bundle.bundle_id == 'd81cd5aee82176065f79abe4ae19db69f5c52c0ca4818d43fd981bf7781dcc41'
+    assert bundle.bundle_id == '4532c9a2e6ce4677322abb97f2bd86028ee8c6f81798f0707086a0d101dc5f9c'
     assert bundle.class_name == 'chicken_vocalization_present'
-    assert bundle.threshold == 0.9999
+    assert bundle.threshold == 0.60
     assert bundle.feature_dimension == 1536
     assert bundle.metadata['perch_model_tree_sha256'] == '3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff'
     raw, score = score_embedding(bundle, np.zeros(1536, dtype=np.float64))
@@ -60,10 +60,10 @@ def test_repository_boundary_and_cards() -> None:
     assert metadata['feature_backbone'] == 'Google Perch 2'
     assert metadata['feature_dimension'] == 1536
     assert metadata['birdnet_relationship'] == 'separate_not_feature_source'
-    assert mirror['hub_repository'] == 'TheVortexProject/chickennet-research-0.2.0-perch2'
-    assert mirror['hub_commit'] == 'e310bcf4c85dbba6cb2bd75af0c29134ee5b1c2c'
-    assert mirror['verified_bundle_id'] == 'd81cd5aee82176065f79abe4ae19db69f5c52c0ca4818d43fd981bf7781dcc41'
-    assert mirror['hub_readme_sha256'] == '52e645e0539f1501a0f7a246b18d99e52da37a50e776df51e9bc1c003a1621a6'
+    assert mirror['hub_repository'] == 'TheVortexProject/chickennet-research-0.3.0-perch2'
+    assert mirror['hub_commit'] == '0645cc04a9ca2f3a6761dd9a82e0eb58e149ef4a'
+    assert mirror['verified_bundle_id'] == '4532c9a2e6ce4677322abb97f2bd86028ee8c6f81798f0707086a0d101dc5f9c'
+    assert mirror['hub_readme_sha256'] == '84ebbc2e3a565723d5081eb22ad3e956d8e8208e6a489249c3549feeccc80b66'
     assert sha256(ROOT / 'README.md') == mirror['hub_readme_sha256']
     assert (ROOT / 'README.md').read_bytes() == (ROOT / 'MODEL_CARD.md').read_bytes()
     text = '\n'.join(
