@@ -7,6 +7,8 @@ tags:
   - perch
   - chickens
   - poultry
+  - sanctuary
+  - homestead
   - edge-ai
   - research
   - non-commercial
@@ -15,6 +17,8 @@ tags:
 # ChickenNet Research 0.3.0 — Perch 2
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25640414.svg)](https://doi.org/10.5281/zenodo.25640414)
+
+The Vortex Project builds non-invasive, edge-first bioacoustic monitoring tools for animal sanctuaries, shelters, homesteads, and companion-pet environments — not industrial or factory-farm setups. All models run locally on Raspberry Pi 4 hardware as human-in-the-loop review aids over frozen Google Perch 2.0 embeddings.
 
 A provenance-locked binary `chicken_vocalization_present` specialist head over frozen 1,536-dimensional Google Perch 2 embeddings.
 
