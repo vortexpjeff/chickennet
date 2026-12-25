@@ -14,6 +14,8 @@ tags:
 
 # ChickenNet Research 0.3.0 — Perch 2
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25640414.svg)](https://doi.org/10.5281/zenodo.25640414)
+
 A provenance-locked binary `chicken_vocalization_present` specialist head over frozen 1,536-dimensional Google Perch 2 embeddings.
 
 > **Status: public noncommercial research artifact; selected spring field candidate with review threshold 0.60 locked in the bundle; NOT deployed.** The live listener is unchanged and this bundle is not installed. This is not a species classifier, a calibrated probability model, or a welfare/behavior/health claim. The prior `chickennet-research-0.2.0-perch2` release remains a historical artifact.
@@ -213,6 +215,10 @@ No source audio is redistributed. No coordinates, private paths, uploader identi
 Machine-readable roles, rights lanes, DOIs, and row counts are in `release/dataset-citations.json`.
 
 ## Suggested citation
+
+**Concept DOI:** [10.5281/zenodo.25640414](https://doi.org/10.5281/zenodo.25640414)  
+**Version DOI:** [10.5281/zenodo.25640415](https://doi.org/10.5281/zenodo.25640415)  
+**Zenodo record:** <https://zenodo.org/record/25640415>
 
 The Vortex Project (2026). *ChickenNet Research 0.3.0 — Perch 2: selected spring chicken-vocalization specialist, threshold 0.60, not deployed* [Model]. Hugging Face. https://huggingface.co/TheVortexProject/chickennet-research-0.3.0-perch2
 

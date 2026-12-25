@@ -1,8 +1,12 @@
 {
   "schema_version": 1,
   "hub_repository": "TheVortexProject/chickennet-research-0.3.0-perch2",
-  "hub_commit": "0645cc04a9ca2f3a6761dd9a82e0eb58e149ef4a",
+  "hub_commit": "bb57bbcb6ce81bfba0ff60d00bab13d33fd879b8",
   "verified_bundle_id": "4532c9a2e6ce4677322abb97f2bd86028ee8c6f81798f0707086a0d101dc5f9c",
-  "hub_readme_sha256": "84ebbc2e3a565723d5081eb22ad3e956d8e8208e6a489249c3549feeccc80b66",
-  "verification": "full-byte mirror sync verified against Hugging Face after ChickenNet 0.3.0 Candidate E publication (threshold 0.60; not deployed)"
+  "hub_readme_sha256": "4ca5bfa30f9047b0b5324ad8249e1811940f658c9fa3ebe475d779cb24e9a47c",
+  "verification": "full-byte mirror sync verified against Hugging Face after Zenodo DOI/citation sync",
+  "zenodo_concept_doi": "10.5281/zenodo.25640414",
+  "zenodo_version_doi": "10.5281/zenodo.25640415",
+  "zenodo_record_id": "25640415",
+  "zenodo_record_url": "https://zenodo.org/record/25640415"
 }
