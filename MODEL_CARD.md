@@ -109,6 +109,7 @@ Load `bundle/weights.npz` only with `allow_pickle=False`. The package does not r
 - `release/training-summary.json` — sanitized aggregate training membership and split audit
 - `release/challenge-summary.json` — frozen research-threshold challenge summaries
 - `release/deployed-threshold-replay.json` — clearly labeled post-selection operational replay
+- `release/dataset-citations.json` — dataset-level citation and rights ledger
 - `SHA256SUMS` — complete public payload inventory
 
 ## Known limits
@@ -124,6 +125,17 @@ Load `bundle/weights.npz` only with `allow_pickle=False`. The package does not r
 ## Rights and provenance
 
 The training matrix includes public permissive and noncommercial research lanes. Because ESC-50-derived material contributed to fitting, this artifact is distributed under CC BY-NC-SA 4.0 for noncommercial research and field evaluation, subject to all upstream terms. No upstream audio is redistributed and this release grants no rights to source recordings or Perch weights.
+
+## Dataset citations
+
+1. Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015–1018). ACM. https://doi.org/10.1145/2733373.2806390 License: CC BY-NC 3.0.
+2. Neethirajan, S. (2023). Vocalization Patterns in Laying Hens - An Analysis of Stress-Induced Audio Responses [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10433023 License: CC BY 4.0.
+3. Aworinde, H., Adebayo, S., Akinwunmi, A., Alabi, O., Ayandiji, A., Oke, O., Oyebamiji, A., Adeyemo, A., Sakpere, A., & Echetama, K. (2023). Poultry Vocalization Signal Dataset for Early Disease Detection (Version 1) [Data set]. Mendeley Data. https://doi.org/10.17632/zp4nf2dxbh.1 License: CC BY 4.0.
+4. Ibars Minguella, A., & Bonay Giner, E. (2026). Vocalization Audio Dataset of Ross-308 Broiler Chickens [Data set]. CORA. https://doi.org/10.34810/DATA3437 License: CC BY 4.0. Attribution: Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record..
+5. Huang, J. (2025). SmartEars: A Practical Framework for Poultry Respiratory Monitoring via Spectrogram-Based Audio Classification and AI-Assisted Labeling (Version 2) [Data set]. Mendeley Data. https://doi.org/10.17632/dy6gtvt4mk.2 License: CC BY 4.0.
+6. van Merriënboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665 License: Not redistributed; see upstream Google Research model terms.
+
+Machine-readable roles, rights lanes, DOIs, and row counts are in `release/dataset-citations.json`.
 
 ## Source
 

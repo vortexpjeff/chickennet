@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "release_id": "chickennet-research-0.2.0-perch2",
+  "note": "Dataset-level citation and rights ledger. Counts match the retained release training summary; public source labels are provenance, not field-occurrence truth.",
+  "sources": [
+    {
+      "id": "esc50",
+      "name": "ESC-50",
+      "citation": "Piczak, K. J. (2015). ESC: Dataset for Environmental Sound Classification. In Proceedings of the 23rd ACM International Conference on Multimedia (pp. 1015–1018). ACM. https://doi.org/10.1145/2733373.2806390",
+      "doi": "10.1145/2733373.2806390",
+      "license": "CC BY-NC 3.0",
+      "url": "https://github.com/karolpiczak/ESC-50",
+      "rights_lane": "research_noncommercial",
+      "role": "Environmental/animal sounds and ESC-50 chicken positives; official folds and source-file groups preserved.",
+      "rows_in_training": 2000,
+      "positive": 80,
+      "negative": 1920
+    },
+    {
+      "id": "laying-hen-control-first",
+      "name": "Vocalization Patterns in Laying Hens",
+      "role": "Laying-hen vocalization positives from weak recording-context labels; experimental stress-context labels are provenance only, not target labels.",
+      "citation": "Neethirajan, S. (2023). Vocalization Patterns in Laying Hens - An Analysis of Stress-Induced Audio Responses [Data set]. Zenodo. https://doi.org/10.5281/zenodo.10433023",
+      "doi": "10.5281/zenodo.10433023",
+      "license": "CC BY 4.0",
+      "url": "https://doi.org/10.5281/zenodo.10433023",
+      "rights_lane": "core_releasable",
+      "rows_in_training": 96,
+      "positive": 96,
+      "negative": 0
+    },
+    {
+      "id": "poultry-health-first",
+      "name": "Poultry Vocalization Signal Dataset for Early Disease Detection",
+      "role": "Poultry-bearing clips (54 positive) plus 25 candidate noise windows explicitly not human-reviewed as chicken absence.",
+      "citation": "Aworinde, H., Adebayo, S., Akinwunmi, A., Alabi, O., Ayandiji, A., Oke, O., Oyebamiji, A., Adeyemo, A., Sakpere, A., & Echetama, K. (2023). Poultry Vocalization Signal Dataset for Early Disease Detection (Version 1) [Data set]. Mendeley Data. https://doi.org/10.17632/zp4nf2dxbh.1",
+      "doi": "10.17632/zp4nf2dxbh.1",
+      "license": "CC BY 4.0",
+      "url": "https://data.mendeley.com/datasets/zp4nf2dxbh/1",
+      "rights_lane": "core_releasable",
+      "rows_in_training": 79,
+      "positive": 54,
+      "negative": 0,
+      "unknown": 25
+    },
+    {
+      "id": "ross308",
+      "name": "Ross-308 broiler vocalization dataset",
+      "role": "Ross-308 broiler positives and environment/ambient negatives; grouped by individual bird.",
+      "citation": "Ibars Minguella, A., & Bonay Giner, E. (2026). Vocalization Audio Dataset of Ross-308 Broiler Chickens [Data set]. CORA. https://doi.org/10.34810/DATA3437",
+      "attribution_note": "Aleix Ibars Minguella and Enric Bonay Giner, as listed in the CORA record.",
+      "doi": "10.34810/DATA3437",
+      "license": "CC BY 4.0",
+      "url": "https://doi.org/10.34810/DATA3437",
+      "rights_lane": "core_releasable",
+      "rows_in_training": 317,
+      "positive": 258,
+      "negative": 59
+    },
+    {
+      "id": "smartears-full",
+      "name": "SmartEars poultry respiratory dataset",
+      "role": "SmartEars chicken-bearing (2,000) and explicit no-chicken (1,000) audio classes.",
+      "citation": "Huang, J. (2025). SmartEars: A Practical Framework for Poultry Respiratory Monitoring via Spectrogram-Based Audio Classification and AI-Assisted Labeling (Version 2) [Data set]. Mendeley Data. https://doi.org/10.17632/dy6gtvt4mk.2",
+      "doi": "10.17632/dy6gtvt4mk.2",
+      "license": "CC BY 4.0",
+      "url": "https://data.mendeley.com/datasets/dy6gtvt4mk/2",
+      "rights_lane": "core_releasable",
+      "rows_in_training": 3000,
+      "positive": 2000,
+      "negative": 1000
+    },
+    {
+      "id": "perch2-backbone",
+      "name": "Perch 2.0 frozen feature backbone",
+      "role": "External frozen feature backbone; weights are not included in this release.",
+      "citation": "van Merriënboer, B., Dumoulin, V., Hamer, J., Harrell, L., Burns, A., & Denton, T. (2025). Perch 2.0: The Bittern Lesson for Bioacoustics. arXiv:2508.04665. https://arxiv.org/abs/2508.04665",
+      "license": "Not redistributed; see upstream Google Research model terms",
+      "url": "https://arxiv.org/abs/2508.04665",
+      "rights_lane": "external_dependency_not_redistributed",
+      "model_tree_sha256": "3fb2d54b3e34534f1130052b25737e54bbb5ebfd340ec040d4510772b64c81ff"
+    }
+  ]
+}
